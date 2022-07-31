@@ -14,6 +14,9 @@
  
 **현재에는 spring이 제공하는 어노테이션 기반으로 설정을 처리하기 때문에 해당 내용들이 많이 빠져있는 상태이다.**
 
+***
+
+
 ## root-context
 
 ### 용도
@@ -21,7 +24,7 @@
 예시를 들면 다음과 같다.   
 * **Service** : Controller에서 전달받은 모델을 비즈니스 로직처리 해주는 클래스이다.  
 * **Repository** : Service에서 전달받거나 혹은 요청받은 DB접근, 처리를 하는데 사용하는 클래스이다. 
-* 그 외 DB정보, Datasource(DB) , DB트랜잭션 처리, DB Connection Pool, MyBatis 설정   
+* 그 외 DB정보, Datasource(DB) , DB트랜잭션 처리, DB Connection Pool, MyBatis 설정  
 **마찬가지로 spring이 제공하는 어노테이션 기반으로 설정을 처리하기 때문에 Bean등록에 대한 부분이 많이 빠져있다..**
  
 
