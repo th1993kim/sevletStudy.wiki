@@ -20,8 +20,8 @@
 ## root-context
 
 ### 용도
- 위에서 찾은 Handler 이후 작동하는 Service 레이어와 Repository 레이어에 대한 설정을 작성하는 xml이다. 주로 비즈니스 로직과 관련된 설정을 해준다.  
-예시를 들면 다음과 같다.   
+ 위에서 찾은 Handler 이후 작동하는 Service 레이어와 Repository 레이어에 대한 설정을 작성하는 xml이다.  
+주로 비즈니스 로직과 관련된 설정을 해준다. 예시를 들면 다음과 같다.   
 * **Service** : Controller에서 전달받은 모델을 비즈니스 로직처리 해주는 클래스이다.  
 * **Repository** : Service에서 전달받거나 혹은 요청받은 DB접근, 처리를 하는데 사용하는 클래스이다. 
 * 그 외 DB정보, Datasource(DB) , DB트랜잭션 처리, DB Connection Pool, MyBatis 설정  
