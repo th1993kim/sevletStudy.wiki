@@ -162,32 +162,6 @@ public class TestFilter implements Filter {
 
 ***
 
-## error-page
-
-### 용도  
-클라이언트에게 error코드마다의 페이지를 보여주기 위해 매핑하는 태그
- **error-code** : 매핑될 에러코드 번호를 등록해준다.  
- **location** : 보여줄 에러페이지를 등록해준다.  
-
-### 사용하기  
-**XML작성**  
-```xml
-    <error-page>
-        <error-code>404</error-code>
-        <location>/WEB-INF/views/error/error.jsp</location>
-    </error-page>
-```
-**HTML 작성**
-```html
-<html>
-<head>
-    <title>에러페이지</title>
-</head>
-<body>
-    <h1>404 에러시 보여주는 페이지</h1>
-</body>
-</html>
-```
 
 참고 URL : https://tlatmsrud.tistory.com/35
            https://nosleep.tistory.com/13
